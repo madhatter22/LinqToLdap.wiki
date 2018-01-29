@@ -1,4 +1,4 @@
-## **Mapping**
+## Mapping
 It's pretty easy to map objects to your directory structure.  Each naming context is similar to a table in RDBMS.  For instance, take this structure:
 
 * DC=example,DC=com
