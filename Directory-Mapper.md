@@ -1,4 +1,4 @@
-Mappings are stored by this class.  It is a property on [LDAP Configuration](LDAP-Configuration) and some of it's functionality is exposed on that class, but it can be shared among multiple configurations.  It uses a [concurrent dictionary](http://msdn.microsoft.com/en-us/library/dd287191.aspx) internally.
+Mappings are stored by this class.  It is a property on [LDAP Configuration](LDAP-Configuration) and some of its functionality is exposed on that class, but it can be shared among multiple configurations.  It uses a [concurrent dictionary](http://msdn.microsoft.com/en-us/library/dd287191.aspx) internally.
 
 ```
 IDrectoryMapper mapper = new DirectoryMapper();
