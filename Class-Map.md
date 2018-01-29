@@ -1,4 +1,3 @@
-## Class Map
 You can create a mapping class to support POCOs.  I'll use the classes from the previous page.  You can opt out of a property mapping for a subclass by using the Ignore() method.  Mapping can be performed either in the constructor or within the PerformMapping method.  However, PerformMapping must always be implemented.
 
 The framework will call PerformMapping for you.  It gives you the option to pass in the NamingContext, ObjectCategory, and ObjectClasses at a later time if you don't want to map that information up front.
