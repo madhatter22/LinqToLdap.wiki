@@ -1,4 +1,3 @@
-## Data Types
 These data types have mapping support
 * string, string[], and Collection<string>
 * bool (nullable)
