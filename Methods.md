@@ -1,4 +1,4 @@
-#### **Where**
+### **Where**
 You can chain any number of where clauses together
 
 ```
@@ -12,7 +12,7 @@ You can chain any number of where clauses together
         .Where(u => u.LastName == "Phobos")
         .Where(u => u.Title == "Knight of Mars");
 ```
-#### **First / Single / Any / Count**
+### **First / Single / Any / Count**
 These are immediate execution methods. I support all of these including the "OrDefault" variations. Single() and SingleOrDefault() will throw exceptions accordingly. First() will not throw an exception if there are no elements in the collection so it behaves the same as FirstOrDefault(). All of these methods make use of LDAP paging controls. If the server does not support paging, then it will fail.  You can use any of these methods in combination with Where and Select. However, if you use Select then order does matter depending on the Select projection. For instance:
 
 ```
@@ -34,7 +34,7 @@ var where = context.Query<User>()
     .Select(u => new User{FirstName = u.FirstName, Last = u.LastName})
     .FirstOrDefault(u => u.Last == "Hatter");
 ```
-#### **ListAttributes and ListServerAttributes**
+### **ListAttributes and ListServerAttributes**
 ListAttributes allows you to list all attributes found and ListServerAttributes is a variation of ListAttributes that allows you to see information about the LDAP server.
 
 ```
@@ -59,7 +59,7 @@ using (LdapConnection connection = new LdapConnection("localhost"))
     }
 }
 ```
-#### **WithControls**
+### **WithControls**
 LDAP controls can be used to modify the behavior of a search request.  ScopedToAttribute and SearchWith are shortcuts that use WithControls to create a AsqRequestControl and SearchOptionsControl respectively.
 
 ```
@@ -69,7 +69,7 @@ using (var context = new DirectoryContext())
         .WithControls(new DirectoryControl[] { ... });
 }
 ```
-#### **IgnoreOC / IncludeOC**
+### **IgnoreOC / IncludeOC**
 These methods give you the ability to change if the mapped ObjectClasses and ObjectCategory will be included or ignored from a query.  See [Class Map](Class-Map), [Attribute Class Map](Attribute-Class-Map), or [Query-By-Example](Query-By-Example) for more information about mapping ObjectCategory and ObjectClasses.
 
 ```
@@ -83,7 +83,7 @@ using (var context = new DirectoryContext())
          .IncludeOC(OC.ObjectClasses);
 }
 ```
-#### **GetRequest**
+### **GetRequest**
 This will evaluate the query and return the raw SearchRequest object.
 
 ```
