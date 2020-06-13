@@ -1,4 +1,4 @@
-## +Querying+
+## Querying
 * [Methods](Methods)
 * [Query-By-Example](Query-By-Example)
 * [Paging](Paging)
