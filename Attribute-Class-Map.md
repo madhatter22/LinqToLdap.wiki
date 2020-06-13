@@ -4,7 +4,7 @@ By default any property with a getter and setter (public, internal, protected, o
 
 Mapping ObjectClasses and / or ObjectCategory gives you the option to include them in all queries or ignore them unless otherwise specified by [IgnoreOC or IncludeOC](Methods).
 
-##### **Basic Mapping**
+### **Basic Mapping**
 ```
 [DirectorySchema("OU=Roles,DC=example,DC=com", ObjectCategory = "Group", ObjectClass = "Group")]
 public class Role
@@ -19,7 +19,7 @@ public class Role
     public Collection<string> Members { get; set; }
 }
 ```
-##### **Subclass Mapping**
+### **Subclass Mapping**
 ```
 [DirectorySchema("OU=Servers,DC=example,DC=com", ObjectClass = "Server")]
 public class Server
