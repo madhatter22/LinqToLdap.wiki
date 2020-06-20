@@ -50,5 +50,5 @@ ldapConfiguration.ConfigurePooledFactory("server:389")
      .AuthenticateAs(new NetworkCredential("account", "password"));
 ```
 ### Custom Factories
-[LDAP Configuration](LDAP-Configuration) will allow you to associate a custom connection factory that implements ILdapConnectionFactory.  The ConnectionFactoryBase class can simplify the process.
+You can associate a custom connection factory that implements ILdapConnectionFactory.  The ConnectionFactoryBase class can simplify the process.
  
