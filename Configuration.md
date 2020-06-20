@@ -11,14 +11,14 @@ var config = new LdapConfiguration()
     .AddMappingsFrom("OtherMappings.dll");
 ```
 ### **Configure Factory**
-There are two default factories available for configuration via LdapConfiguration.  You can read more about them in the [Connection Factories](Connection-Factories) section.  You can also specify a custom factory that implements ILdapConnectionFactory.
+There are two default factories available for configuration via LdapConfiguration.  You can read more about them below.  You can also specify a custom factory that implements ILdapConnectionFactory.
 
 ```
 config.ConfigureFactory("myserver.com");
 
 config.ConfigurePooledFactory("myserver.com");
 
-config.ConfigureCustomFactory(/**custom factory**/);
+config.ConfigureCustomFactory(/**custom factory implmentation**/);
 ```
 ## Connection Factories
 ### Basic Connection Factory
@@ -45,7 +45,7 @@ This connection factory can only be configured from the LdapConfiguration.  The 
 
 ```
 ldapConfiguration.ConfigurePooledFactory("server:389")
-     .MinPoolSizeIs(1)
+     .MinPoolSizeIs(0)
      .MaxPoolSizeIs(50)
      .AuthenticateAs(new NetworkCredential("account", "password"));
 ```
