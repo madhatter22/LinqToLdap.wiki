@@ -9,13 +9,13 @@ Mapping ObjectClasses and / or ObjectCategory gives you the option to include th
 [DirectorySchema("OU=Roles,DC=example,DC=com", ObjectCategory = "Group", ObjectClass = "Group")]
 public class Role
 {
-    [DistinguishedName](DistinguishedName)
+    [DistinguishedName]
     public string DistinguishedName { get; set; }
 
-    [DirectoryAttribute("cn", ReadOnly = true)]
+    [DirectoryAttribute("cn", ReadOnlyOnAdd = true, ReadOnlyOnSet = true)]
     public string CommonName { get; set; }
 
-    [DirectoryAttribute](DirectoryAttribute)
+    [DirectoryAttribute]
     public Collection<string> Members { get; set; }
 }
 ```
@@ -24,13 +24,13 @@ public class Role
 [DirectorySchema("OU=Servers,DC=example,DC=com", ObjectClass = "Server")]
 public class Server
 {
-    [DistinguishedName](DistinguishedName)
+    [DistinguishedName]
     public string DistinguishedName { get; set; }
 
-    [DirectoryAttribute(ReadOnly = true)]
+    [DirectoryAttribute(ReadOnlyOnAdd = true, ReadOnlyOnSet = true)]
     public string Cn { get; set; }
 
-    [DirectoryAttribute("objectguid", StoreGenerated = true)]
+    [DirectoryAttribute("objectguid", ReadOnlyOnAdd = true, ReadOnlyOnSet = true)]
     public Guid Guid { get; set; }
 
     [DirectoryAttribute]
