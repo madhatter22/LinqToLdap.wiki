@@ -22,7 +22,7 @@ config.ConfigureCustomFactory(/**custom factory**/);
 ```
 ## Connection Factories
 ### Basic Connection Factory
-The LdapConnectionFactory class is a basic factory that allows you to configure the creation of connections and create them.  It will create a connection on demand and dispose any connection passed to ReleaseConnection.  It is stand alone or one can be configured on [LDAP Configuration](LDAP-Configuration).
+The LdapConnectionFactory class is a basic factory that allows you to configure the creation of connections and create them.  It will create a connection on demand and dispose any connection passed to ReleaseConnection.  It is stand alone or one can be configured on LdapConfiguration.
 
 ```
 // standalone
@@ -41,7 +41,7 @@ var connection = ldapConfiguration.ConnectionFactory.GetConnection();
 ldapConfiguration.ConnectionFactory.ReleaseConnection(connection);
 ```
 ### Pooled Connection Factory
-This connection factory can only be configured from the [LDAP Configuration](LDAP-Configuration).  The initial authentication bind is often the most expensive part of performing a query.  Using a connection pool can reuse connections that have already been authenticated.  This can be useful in environments that need to perform a large number of queries from different clients.
+This connection factory can only be configured from the LdapConfiguration.  The initial authentication bind is often the most expensive part of performing a query.  Using a connection pool can reuse connections that have already been authenticated.  This can be useful in environments that need to perform a large number of queries from different clients.
 
 ```
 ldapConfiguration.ConfigurePooledFactory("server:389")
