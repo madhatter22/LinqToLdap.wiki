@@ -4,5 +4,6 @@ LINQ to LDAP is built on top of System.DirectoryServices.Protocols.  POCO mappin
 * [Mapping](Mapping)
 * [Configuration](Configuration)
 * [Directory Context](Directory-Context)
+* [LdapConnection extensions](LdapConnection-Extensions)
 * [Querying](Querying)
 * [Directory Modifications](Directory-Modifications)
