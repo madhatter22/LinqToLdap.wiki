@@ -1,4 +1,4 @@
-![](https://github.com/madhatter22/LinqToLdap/blob/feature/net-standard/linqtoldap_logo_small.png)
+![](https://github.com/madhatter22/LinqToLdap/blob/master/linqtoldap_logo_small.png)
 
 LINQ to LDAP is built on top of [System.DirectoryServices.Protocols](https://docs.microsoft.com/en-us/dotnet/api/system.directoryservices.protocols?view=dotnet-plat-ext-3.1).
 * [Mapping](Mapping)
