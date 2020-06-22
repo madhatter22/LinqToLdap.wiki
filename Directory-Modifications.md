@@ -132,6 +132,24 @@ string groupDn = "CN=Test Group,CN=Groups,DC=example,DC=com";
 context.AddAttribute(groupDn, "member", userDn);
 context.DeleteAttribute(groupDn, "member", userDn);
 
+//can also be accomplished via LdapConnection extensions:
+connection.Update(
+     new DirectoryAttributes(userDn)
+          .AddModification("Fake User".ToDirectoryModification("PreferredName", DirectoryAttributeOperation.Add))
+    );
+connection.Update(
+     new DirectoryAttributes(userDn)
+          .AddModification(default(object).ToDirectoryModification("PreferredName", DirectoryAttributeOperation.Delete))
+    );
+
+connection.Update(
+     new DirectoryAttributes(groupDn)
+          .AddModification(userDn.ToDirectoryModification("member", DirectoryAttributeOperation.Add))
+    );
+connection.Update(
+     new DirectoryAttributes(groupDn)
+          .AddModification(userDn.ToDirectoryModification("member", DirectoryAttributeOperation.Delete))
+    );
 ```
 
 ## Event Listeners
