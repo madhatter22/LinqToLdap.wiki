@@ -1,4 +1,4 @@
-Everthing you can accomplish using a DirectoryContext object can also be accomplished using the [LdapConnection](https://docs.microsoft.com/en-us/dotnet/api/system.directoryservices.protocols.ldapconnection?view=dotnet-plat-ext-3.1) object directly.
+Everthing you can accomplish using a [DirectoryContext](Directory-Context) object can also be accomplished using the [LdapConnection](https://docs.microsoft.com/en-us/dotnet/api/system.directoryservices.protocols.ldapconnection?view=dotnet-plat-ext-3.1) object directly.
 ```
 using (var connection = new LdapConnection("localhost:389"))
 {
