@@ -1,4 +1,3 @@
-## Directory Context
 The DirectoryContext class provides access to CRUD operations.  You can create a DirectoryContext in the following ways:
 
 #### **From LdapConfiguration**
