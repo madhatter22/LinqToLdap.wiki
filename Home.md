@@ -8,3 +8,4 @@ LINQ to LDAP is built on top of [System.DirectoryServices.Protocols](https://doc
 * [Querying](Querying)
 * [Directory Modifications](Directory-Modifications)
 * [Lifetime Management](Lifetime-Management)
+* [Manage Passwords](Manage-Passwords)
