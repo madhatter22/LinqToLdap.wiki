@@ -1,5 +1,3 @@
-## LDAP Configuration
-
 The LdapConfiguration class allows you to configure your class mappings, set the page size for the server (defaults to 500), control the scope of the configuration, disable paging, and configure a default connection factory for DirectoryContext.  The configuration should only be done once, but you can have one or more configurations at a time.
 
 ### **Add Mappings**
