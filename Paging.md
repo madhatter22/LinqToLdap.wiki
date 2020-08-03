@@ -57,7 +57,7 @@ if (page.HasNextPage)
 }
 ```
 ### **Disable Paging**
-Paging can be disabled globally with the DisablePaging method on [LDAP Configuration](LDAP-Configuration) or at the query level with the WithoutPaging method.  However, without paging it is possible to encounter a size limit exceeded error from the directory.
+Paging can be disabled globally with the DisablePaging method on [LDAP Configuration](Configuration) or at the query level with the WithoutPaging method.  However, without paging it is possible to encounter a size limit exceeded error from the directory.
 
 ```
 List<string> allEntries = context.Query<User>()
